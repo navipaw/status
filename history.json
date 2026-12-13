@@ -3,7 +3,7 @@
   "services": {
     "web": {
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 1121,
+      "consecutiveSuccesses": 1122,
       "state": "operational",
       "days": {
         "2026-09-14": {
@@ -373,8 +373,8 @@
           "runningFailures": 0
         },
         "2026-12-13": {
-          "recordedProbes": 1,
-          "successfulProbes": 1,
+          "recordedProbes": 2,
+          "successfulProbes": 2,
           "maxConsecutiveFailures": 0,
           "runningFailures": 0
         }
@@ -382,7 +382,7 @@
     },
     "database": {
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 502,
+      "consecutiveSuccesses": 503,
       "state": "operational",
       "days": {
         "2026-09-14": {
@@ -752,13 +752,13 @@
           "runningFailures": 0
         },
         "2026-12-13": {
-          "recordedProbes": 1,
-          "successfulProbes": 1,
+          "recordedProbes": 2,
+          "successfulProbes": 2,
           "maxConsecutiveFailures": 0,
           "runningFailures": 0
         }
       }
     }
   },
-  "lastCheckedAt": "2026-12-13T02:20:57.455Z"
+  "lastCheckedAt": "2026-12-13T16:27:36.674Z"
 }
