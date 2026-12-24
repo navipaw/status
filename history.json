@@ -3,15 +3,9 @@
   "services": {
     "web": {
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 1159,
+      "consecutiveSuccesses": 1160,
       "state": "operational",
       "days": {
-        "2026-09-24": {
-          "recordedProbes": 6,
-          "successfulProbes": 6,
-          "maxConsecutiveFailures": 0,
-          "runningFailures": 0
-        },
         "2026-09-25": {
           "recordedProbes": 6,
           "successfulProbes": 6,
@@ -375,6 +369,12 @@
         "2026-12-23": {
           "recordedProbes": 4,
           "successfulProbes": 4,
+          "maxConsecutiveFailures": 0,
+          "runningFailures": 0
+        },
+        "2026-12-24": {
+          "recordedProbes": 1,
+          "successfulProbes": 1,
           "maxConsecutiveFailures": 0,
           "runningFailures": 0
         }
@@ -382,15 +382,9 @@
     },
     "database": {
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 540,
+      "consecutiveSuccesses": 541,
       "state": "operational",
       "days": {
-        "2026-09-24": {
-          "recordedProbes": 6,
-          "successfulProbes": 6,
-          "maxConsecutiveFailures": 0,
-          "runningFailures": 0
-        },
         "2026-09-25": {
           "recordedProbes": 6,
           "successfulProbes": 6,
@@ -756,9 +750,15 @@
           "successfulProbes": 4,
           "maxConsecutiveFailures": 0,
           "runningFailures": 0
+        },
+        "2026-12-24": {
+          "recordedProbes": 1,
+          "successfulProbes": 1,
+          "maxConsecutiveFailures": 0,
+          "runningFailures": 0
         }
       }
     }
   },
-  "lastCheckedAt": "2026-12-23T20:41:53.166Z"
+  "lastCheckedAt": "2026-12-24T00:54:22.905Z"
 }
